@@ -1,0 +1,49 @@
+# Dependencies and build output
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Training photos are not published until consent is confirmed.
+# They may exist in a local working copy for preview only; never commit them.
+public/images/photos/briefing-sukma-shirts.jpg
+public/images/photos/briefing-sukma-shirts.webp
+public/images/photos/briefing-sukma-shirts-800.webp
+public/images/photos/caregiver-bed-pan-practice.jpg
+public/images/photos/caregiver-bed-pan-practice.webp
+public/images/photos/caregiver-bed-pan-practice-800.webp
+public/images/photos/caregiver-blood-pressure-practice.jpg
+public/images/photos/caregiver-blood-pressure-practice.webp
+public/images/photos/caregiver-blood-pressure-practice-800.webp
+public/images/photos/caregiver-crutch-assistance-practice.jpg
+public/images/photos/caregiver-crutch-assistance-practice.webp
+public/images/photos/caregiver-crutch-assistance-practice-800.webp
+public/images/photos/caregiver-making-bed-practice.jpg
+public/images/photos/caregiver-making-bed-practice.webp
+public/images/photos/caregiver-making-bed-practice-800.webp
+public/images/photos/caregiver-trainees-group.jpg
+public/images/photos/caregiver-trainees-group.webp
+public/images/photos/caregiver-trainees-group-800.webp
+public/images/photos/caregiver-wheelchair-practice.jpg
+public/images/photos/caregiver-wheelchair-practice.webp
+public/images/photos/caregiver-wheelchair-practice-800.webp
+public/images/photos/construction-trainees-briefing.jpg
+public/images/photos/construction-trainees-briefing.webp
+public/images/photos/construction-trainees-briefing-800.webp
+public/images/photos/electrical-installation-practice.jpg
+public/images/photos/electrical-installation-practice.webp
+public/images/photos/electrical-installation-practice-800.webp
+public/images/photos/japanese-class.jpg
+public/images/photos/japanese-class.webp
+public/images/photos/japanese-class-800.webp
+public/images/photos/outdoor-training-walk.jpg
+public/images/photos/outdoor-training-walk.webp
+public/images/photos/outdoor-training-walk-800.webp
+public/images/photos/plastering-practice.jpg
+public/images/photos/plastering-practice.webp
+public/images/photos/plastering-practice-800.webp
