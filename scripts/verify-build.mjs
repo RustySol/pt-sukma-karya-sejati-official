@@ -108,9 +108,42 @@ for (const metaFile of ["sitemap.xml", "robots.txt"]) {
   }
 }
 
+// 2b. Verify out/index.html is the Indonesian homepage and /id/ canonical points to /
+const rootHtmlPath = path.join(outDir, "index.html");
+if (fs.existsSync(rootHtmlPath)) {
+  const rootHtml = fs.readFileSync(rootHtmlPath, "utf8");
+  if (!rootHtml.includes('<html lang="id">')) {
+    fail('out/index.html missing <html lang="id">');
+  }
+  if (!/<h1[^>]*>[^<]*Pekerja Indonesia/.test(rootHtml)) {
+    fail('out/index.html missing Indonesian home <h1> text ("Pekerja Indonesia")');
+  }
+  if (!rootHtml.includes("site-header")) {
+    fail("out/index.html missing site-header navbar");
+  }
+  if (rootHtml.includes("root-landing") || rootHtml.includes("root-card")) {
+    fail("out/index.html still contains old chooser markup (root-landing/root-card)");
+  }
+  const rootCanonicalMatch = rootHtml.match(/<link rel="canonical" href="([^"]+)"/);
+  const rootCanonical = rootCanonicalMatch ? rootCanonicalMatch[1] : "";
+  if (!rootCanonical.endsWith("/") || rootCanonical.endsWith("/id/")) {
+    fail(`out/index.html canonical should end with / (not /id/), got: ${rootCanonical}`);
+  }
+}
+
+const idHtmlPath = path.join(outDir, "id/index.html");
+if (fs.existsSync(idHtmlPath)) {
+  const idHtml = fs.readFileSync(idHtmlPath, "utf8");
+  const idCanonicalMatch = idHtml.match(/<link rel="canonical" href="([^"]+)"/);
+  const idCanonical = idCanonicalMatch ? idCanonicalMatch[1] : "";
+  if (!idCanonical.endsWith("/") || idCanonical.endsWith("/id/")) {
+    fail(`out/id/index.html canonical should end with / (not /id/), got: ${idCanonical}`);
+  }
+}
+
 if (failures === 0) {
   pass(
-    `All ${expectedHtmlFiles.length} exported pages passed HTML lang, title, meta description, canonical, hreflang, single h1, and JSON-LD parse checks.`,
+    `All ${expectedHtmlFiles.length} exported pages passed HTML lang, title, meta description, canonical, hreflang, single h1, JSON-LD, and root Indonesian homepage checks.`,
   );
 }
 

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { company } from "./company";
-import { siteConfig, type Locale } from "./site-config";
+import { homeHref, siteConfig, type Locale } from "./site-config";
 
 const DEFAULT_OG_IMAGE_PATH = "/images/generated/gen-hero-pattern.webp";
 
@@ -38,22 +38,38 @@ export function buildPageMetadata(options: {
     modifiedTime,
   } = options;
 
-  const suffix = pathWithoutLang
-    ? `/${pathWithoutLang.replace(/^\/+|\/+$/g, "")}/`
-    : "/";
-  const canonicalUrl = absoluteUrl(`/${lang}${suffix}`);
+  const trimmedPath = pathWithoutLang.replace(/^\/+|\/+$/g, "");
+  const isHome = trimmedPath === "";
+  const suffix = trimmedPath ? `/${trimmedPath}/` : "/";
+  const canonicalUrl = isHome
+    ? absoluteUrl(homeHref(lang))
+    : absoluteUrl(`/${lang}${suffix}`);
 
   const languages: Record<string, string> = {};
-  if (availableLanguages.includes("en")) {
-    languages.en = absoluteUrl(`/en${suffix}`);
-  }
-  if (availableLanguages.includes("id")) {
-    languages.id = absoluteUrl(`/id${suffix}`);
-  }
-  if (availableLanguages.includes("en")) {
-    languages["x-default"] = absoluteUrl(`/en${suffix}`);
-  } else if (availableLanguages.includes("id")) {
-    languages["x-default"] = absoluteUrl(`/id${suffix}`);
+  if (isHome) {
+    if (availableLanguages.includes("en")) {
+      languages.en = absoluteUrl(homeHref("en"));
+    }
+    if (availableLanguages.includes("id")) {
+      languages.id = absoluteUrl(homeHref("id"));
+    }
+    if (availableLanguages.includes("id")) {
+      languages["x-default"] = absoluteUrl(homeHref("id"));
+    } else if (availableLanguages.includes("en")) {
+      languages["x-default"] = absoluteUrl(homeHref("en"));
+    }
+  } else {
+    if (availableLanguages.includes("en")) {
+      languages.en = absoluteUrl(`/en${suffix}`);
+    }
+    if (availableLanguages.includes("id")) {
+      languages.id = absoluteUrl(`/id${suffix}`);
+    }
+    if (availableLanguages.includes("en")) {
+      languages["x-default"] = absoluteUrl(`/en${suffix}`);
+    } else if (availableLanguages.includes("id")) {
+      languages["x-default"] = absoluteUrl(`/id${suffix}`);
+    }
   }
 
   const ogImageUrl = absoluteAssetUrl(imagePath || DEFAULT_OG_IMAGE_PATH);

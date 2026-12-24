@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { getContent } from "@/content";
 import { buildWhatsAppUrl, company } from "@/lib/company";
-import type { Locale } from "@/lib/site-config";
+import { homeHref, type Locale } from "@/lib/site-config";
 import { FloatingWhatsApp } from "./FloatingWhatsApp";
 import { WhatsAppIcon } from "./Icons";
 
@@ -32,8 +32,10 @@ export function PageShell({
   const currentYear = new Date().getFullYear();
   const generalWaUrl = buildWhatsAppUrl(t.whatsappMessages.general);
 
+  const homeLink = homeHref(lang);
+
   const navItems: { key: NavSection; label: string; href: string }[] = [
-    { key: "home", label: t.nav.home, href: `/${lang}/` },
+    { key: "home", label: t.nav.home, href: homeLink },
     { key: "employers", label: t.nav.employers, href: `/${lang}/employers/` },
     {
       key: "jobseekers",
@@ -48,13 +50,9 @@ export function PageShell({
 
   return (
     <>
-      <a href="#main-content" className="skip-link">
-        {t.skip}
-      </a>
-
       <header className="site-header">
         <div className="container header-top">
-          <Link href={`/${lang}/`} className="brand-link">
+          <Link href={homeLink} className="brand-link">
             <img
               src="/logo/sukma-logo.svg"
               alt={t.alt.logo}
