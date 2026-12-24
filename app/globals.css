@@ -80,8 +80,7 @@ a:hover {
 
 .on-dark :focus-visible,
 .site-footer :focus-visible,
-.hero :focus-visible,
-.cta-band :focus-visible {
+.hero :focus-visible {
   outline-color: var(--brand-yellow);
 }
 
@@ -562,6 +561,14 @@ h3 {
     grid-template-columns: 1.25fr 0.95fr;
     gap: 2.5rem;
   }
+
+  .hero-grid.hero-grid-single {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hero-grid-single .hero-content {
+  max-width: 46rem;
 }
 
 .hero-content h1 {
@@ -615,73 +622,6 @@ h3 {
   width: 100%;
   height: auto;
   object-fit: cover;
-}
-
-/* Designed hero brand emblem card (used when training photos are off) */
-.hero-brand-card {
-  position: relative;
-  overflow: hidden;
-  border-radius: var(--radius-lg);
-  background: linear-gradient(
-    145deg,
-    rgba(0, 39, 92, 0.9) 0%,
-    rgba(0, 59, 140, 0.82) 100%
-  );
-  border: 1px solid rgba(255, 222, 89, 0.5);
-  padding: 2.25rem 1.75rem;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  gap: 1rem;
-  box-shadow: 0 18px 42px rgba(0, 20, 56, 0.32);
-}
-
-.hero-brand-card-arcs {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-  opacity: 0.2;
-}
-
-.hero-brand-mark {
-  position: relative;
-  z-index: 1;
-  width: 132px;
-  height: 132px;
-  padding: 1rem;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.08);
-  border: 2px solid rgba(237, 175, 56, 0.65);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.hero-brand-mark img {
-  width: 100%;
-  height: 100%;
-}
-
-.hero-brand-title {
-  position: relative;
-  z-index: 1;
-  font-size: 1.25rem;
-  font-weight: 800;
-  color: #ffffff;
-  margin: 0;
-}
-
-.hero-brand-tagline {
-  position: relative;
-  z-index: 1;
-  margin: 0;
-  font-size: 0.95rem;
-  font-weight: 600;
-  color: var(--brand-yellow);
-  letter-spacing: 0.03em;
 }
 
 /* Sub-page header banner */
@@ -756,11 +696,6 @@ h3 {
     grid-template-columns: 1.25fr 0.75fr;
     gap: 2.5rem;
   }
-
-  .page-banner-grid.has-emblem {
-    grid-template-columns: 1fr auto;
-    gap: 2rem;
-  }
 }
 
 .page-banner h1 {
@@ -805,49 +740,6 @@ h3 {
   border-radius: var(--radius-md);
 }
 
-.page-banner-emblem {
-  position: relative;
-  width: 112px;
-  height: 112px;
-  border-radius: 50%;
-  background: rgba(0, 27, 68, 0.65);
-  border: 1px solid rgba(255, 222, 89, 0.5);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 14px 30px rgba(0, 20, 56, 0.28);
-}
-
-@media (min-width: 860px) {
-  .page-banner-emblem {
-    width: 148px;
-    height: 148px;
-    justify-self: end;
-  }
-}
-
-.page-banner-emblem-rings {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-}
-
-.page-banner-emblem img {
-  position: relative;
-  z-index: 1;
-  width: 64px;
-  height: 64px;
-}
-
-@media (min-width: 860px) {
-  .page-banner-emblem img {
-    width: 84px;
-    height: 84px;
-  }
-}
-
 /* Home About split layout */
 .about-split {
   display: grid;
@@ -880,48 +772,6 @@ h3 {
     max-width: 260px;
     justify-self: end;
   }
-}
-
-/* Vision & Mission balanced grid */
-.vision-mission-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1.25rem;
-}
-
-.vision-mission-grid > * {
-  min-width: 0;
-}
-
-@media (min-width: 760px) {
-  .vision-mission-grid {
-    grid-template-columns: 0.85fr 1.15fr;
-    gap: 1.5rem;
-    align-items: stretch;
-  }
-}
-
-.vision-card {
-  background: var(--brand-blue-soft);
-  border-color: var(--brand-blue-tint);
-  padding: 1.75rem;
-}
-
-.mission-card {
-  padding: 1.75rem;
-}
-
-.vision-statement {
-  font-size: 1.08rem;
-  line-height: 1.65;
-  color: var(--brand-blue-deep);
-  font-weight: 500;
-}
-
-.mission-statement {
-  font-size: 0.98rem;
-  line-height: 1.65;
-  color: var(--text-secondary);
 }
 
 .section-title-inline {
@@ -1088,27 +938,30 @@ h3 {
   flex-wrap: wrap;
   gap: 0.65rem;
   list-style: none;
-  margin: 0 0 1rem;
+  margin: 0;
   padding: 0;
 }
 
 .country-chip {
   display: inline-flex;
   align-items: center;
-  padding: 0.5rem 1rem;
+  gap: 0.5rem;
+  padding: 0.5rem 0.95rem 0.5rem 0.75rem;
   background: var(--surface);
   border: 1px solid var(--border-strong);
-  border-left: 4px solid var(--brand-blue);
   border-radius: 999px;
   font-weight: 700;
   font-size: 0.95rem;
   color: var(--text-primary);
 }
 
-.muted-note {
-  margin: 0;
-  color: var(--text-muted);
-  font-size: 0.95rem;
+.country-flag {
+  width: 20px;
+  height: 15px;
+  object-fit: cover;
+  border-radius: 2px;
+  border: 1px solid #d1d5db;
+  flex-shrink: 0;
 }
 
 /* Gallery & Photo grids */
@@ -1466,42 +1319,46 @@ h3 {
   margin: 1.5rem 0;
 }
 
-/* Closing CTA band */
-.cta-band {
-  background: linear-gradient(
-    135deg,
-    var(--brand-blue-deep) 0%,
-    var(--brand-blue) 100%
-  );
+/* Floating WhatsApp button */
+.floating-whatsapp {
+  position: fixed;
+  right: 20px;
+  bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  z-index: 45;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background-color: #25d366;
   color: #ffffff;
-  padding-top: 3.25rem;
-  padding-bottom: 3.25rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+  transition: transform 150ms ease, background-color 150ms ease,
+    box-shadow 150ms ease;
 }
 
-.cta-band-inner {
-  display: flex;
-  flex-direction: column;
-  gap: 1.25rem;
-  align-items: flex-start;
-}
-
-@media (min-width: 820px) {
-  .cta-band-inner {
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
+@media (min-width: 640px) {
+  .floating-whatsapp {
+    width: 56px;
+    height: 56px;
   }
 }
 
-.cta-band h2 {
-  margin: 0 0 0.4rem;
-  font-size: clamp(1.45rem, 3vw, 1.95rem);
+.floating-whatsapp:hover {
+  background-color: #1ebe5d;
   color: #ffffff;
+  transform: scale(1.06);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.28);
 }
 
-.cta-band p {
-  margin: 0;
+.floating-whatsapp:focus-visible {
+  background-color: #1ebe5d;
   color: #ffffff;
+  outline: 3px solid var(--brand-blue);
+  outline-offset: 3px;
+  transform: scale(1.06);
 }
 
 /* Footer */

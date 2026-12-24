@@ -68,7 +68,6 @@ export default async function JobSeekersPage({
         <div className="container page-banner-grid has-media">
           <div>
             <h1>{t.jobSeekers.h1}</h1>
-            <p className="page-banner-lead">{t.jobSeekers.intro}</p>
             <div className="btn-group">
               <a
                 href={jobSeekerWaUrl}
@@ -136,10 +135,7 @@ export default async function JobSeekersPage({
       {/* Countries of placement */}
       <section className="section section-soft-blue">
         <div className="container">
-          <CountryChips
-            heading={t.shared.countriesHeading}
-            note={t.shared.countriesNote}
-          />
+          <CountryChips heading={t.shared.countriesHeading} />
         </div>
       </section>
 

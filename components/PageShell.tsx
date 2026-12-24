@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import { getContent } from "@/content";
 import { buildWhatsAppUrl, company } from "@/lib/company";
 import type { Locale } from "@/lib/site-config";
+import { FloatingWhatsApp } from "./FloatingWhatsApp";
 import { WhatsAppIcon } from "./Icons";
 
 export type NavSection =
@@ -72,15 +73,6 @@ export function PageShell({
             >
               {t.nav.language}
             </Link>
-            <a
-              href={generalWaUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-whatsapp btn-sm"
-            >
-              <WhatsAppIcon size={16} />
-              <span>{t.cta.whatsapp}</span>
-            </a>
           </div>
 
           <div className="mobile-controls">
@@ -232,6 +224,8 @@ export function PageShell({
           </div>
         </div>
       </footer>
+
+      <FloatingWhatsApp href={generalWaUrl} label={t.cta.whatsapp} />
     </>
   );
 }

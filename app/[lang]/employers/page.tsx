@@ -4,16 +4,11 @@ import { CountryChips } from "@/components/CountryChips";
 import { EnquiryForm } from "@/components/EnquiryForm";
 import { SectorIcon, SwirlDivider, WhatsAppIcon } from "@/components/Icons";
 import { PageShell } from "@/components/PageShell";
-import { ResponsivePhoto } from "@/components/ResponsivePhoto";
 import { getContent } from "@/content";
 import { buildWhatsAppUrl, company } from "@/lib/company";
 import { buildPageMetadata } from "@/lib/seo";
 import { isLocale, type Locale } from "@/lib/site-config";
-import {
-  EMPLOYERS_PHOTO_KEYS,
-  getTrainingPhotos,
-  type TrainingPhotoKey,
-} from "@/lib/training-photos";
+import { EMPLOYERS_PHOTO_KEYS, getTrainingPhotos } from "@/lib/training-photos";
 
 export async function generateMetadata({
   params,
@@ -131,55 +126,7 @@ export default async function EmployersPage({
       {/* Countries */}
       <section className="section section-soft-blue">
         <div className="container">
-          <CountryChips
-            heading={t.shared.countriesHeading}
-            note={t.shared.countriesNote}
-          />
-        </div>
-      </section>
-
-      {/* Preparation and training */}
-      <section className="section">
-        <div className="container">
-          {trainingPhotos.length > 0 ? (
-            <>
-              <div className="section-header">
-                <h2>{t.employers.preparationHeading}</h2>
-                <p>{t.employers.preparationBody}</p>
-              </div>
-              <div className="photo-grid">
-                {trainingPhotos.map((photo) => (
-                  <figure key={photo.key} className="photo-card">
-                    <ResponsivePhoto
-                      photo={photo}
-                      alt={t.alt.training[photo.key as TrainingPhotoKey]}
-                      sizes="(min-width: 920px) 30vw, (min-width: 560px) 46vw, 100vw"
-                    />
-                  </figure>
-                ))}
-              </div>
-            </>
-          ) : (
-            <div className="split-grid">
-              <div>
-                <div className="section-header">
-                  <h2>{t.employers.preparationHeading}</h2>
-                </div>
-                <div className="prose-text">
-                  <p>{t.employers.preparationBody}</p>
-                </div>
-              </div>
-              <div className="illustration-panel">
-                <img
-                  src="/images/generated/gen-employers.webp"
-                  alt=""
-                  width={1152}
-                  height={864}
-                  loading="lazy"
-                />
-              </div>
-            </div>
-          )}
+          <CountryChips heading={t.shared.countriesHeading} />
         </div>
       </section>
 

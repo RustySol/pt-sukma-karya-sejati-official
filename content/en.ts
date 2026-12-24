@@ -48,7 +48,6 @@ export const en: SiteContent = {
       "Manufacturing",
     ],
     countriesHeading: "Countries of placement",
-    countriesNote: "Availability depends on current demand. Ask us on WhatsApp.",
     officePhoneLine: "Office phone: 021-6194664",
   },
   home: {
@@ -58,12 +57,12 @@ export const en: SiteContent = {
       "PT Sukma Karya Sejati is a licensed Indonesian placement company (P3MI), established in 1996, placing Indonesian workers in 8 countries. Employers, agencies and job seekers: chat on WhatsApp.",
     hero: {
       h1: "Indonesian workers, prepared and placed by a licensed company",
-      sub: "PT Sukma Karya Sejati is a licensed manpower placement company in Indonesia, established in 1996.",
+      sub: "PT Sukma Karya Sejati has placed Indonesian workers abroad since 1996.",
       licenceLinePrefix: "SIP3MI No. 91201093322550001",
       licenceStatus: "Status on SISKOP2MI: Aktif",
     },
     twoPaths: {
-      heading: "Who are you?",
+      heading: "How can we help?",
       employersTitle: "Employers & Agencies",
       employersBody: "Tell us the type of worker and country you need.",
       jobSeekersTitle: "Job Seekers",
@@ -72,23 +71,17 @@ export const en: SiteContent = {
     },
     about: {
       heading: "About our company",
-      body: "PT. Sukma Karya Sejati is a licensed manpower placement company in Indonesia, established in 1996. We specialize in placing workers abroad by leveraging the international job market. Our focus is on enhancing the skills of Indonesian Migrant Workers and providing optimal protection throughout the preparation, placement, and post-placement processes. This ensures that employers or clients find workers who meet their requirements and possess the necessary skills.",
+      body: "Since 1996, we have placed Indonesian workers abroad, mainly in domestic work such as baby sitters and caregivers, and also in hospitality, construction, plantation and manufacturing.",
       moreLink: "More about us and our licence →",
     },
     sectors: {
       heading: "Sectors we place workers in",
-      intro:
-        "We primarily place workers in domestic roles, such as baby sitters and caregivers, as well as in hospitality, construction, plantation, and manufacturing sectors.",
     },
     trainingPictures: {
       heading: "Training in pictures",
     },
     articlesTeaser: {
       heading: "Articles",
-    },
-    closingCta: {
-      heading: "Talk to us on WhatsApp",
-      text: "Employers, agencies and job seekers can message us directly.",
     },
   },
   employers: {
@@ -98,7 +91,7 @@ export const en: SiteContent = {
       "Recruit Indonesian workers through PT Sukma Karya Sejati, a licensed placement company (SIP3MI 91201093322550001) established in 1996. Send your requirements on WhatsApp.",
     h1: "Indonesian workers for employers and agencies abroad",
     intro:
-      "With over a decade of experience and strong relationships with agencies abroad, we strive to assist Indonesian workers with the expertise needed for international positions.",
+      "Tell us the country, the type of worker and how many you need. We reply on WhatsApp.",
     includeHeading: "What to include in your enquiry",
     includeItems: [
       "Country of placement",
@@ -108,9 +101,6 @@ export const en: SiteContent = {
     ],
     replyNote: "We reply on WhatsApp.",
     sectorsHeading: "Sectors",
-    preparationHeading: "Preparation and training",
-    preparationBody:
-      "The program for placing workers abroad leverages the international job market by enhancing the skills and competencies of Indonesian migrant workers. It includes comprehensive protection measures throughout the preparation, placement, and post-placement stages. This ensures that employers and clients can easily find workers who meet their specific requirements and possess the necessary skills.",
     licenceHeading: "Check our licence",
     licenceBody:
       "PT Sukma Karya Sejati holds SIP3MI No. 91201093322550001, issued 5 November 2021. You can view our company profile on the government SISKOP2MI site.",
@@ -120,8 +110,6 @@ export const en: SiteContent = {
     metaDescription:
       "Interested in working abroad? Ask PT Sukma Karya Sejati, a licensed Indonesian placement company established in 1996, on WhatsApp, and check our licence on SISKOP2MI.",
     h1: "Interested in working abroad?",
-    intro:
-      "Our focus is on enhancing the skills of Indonesian Migrant Workers and providing optimal protection throughout the preparation, placement, and post-placement processes.",
     checkHeading: "Before you apply anywhere, check the licence",
     checkBody:
       "Only use placement companies licensed by the Indonesian government. You can check PT Sukma Karya Sejati (SIP3MI No. 91201093322550001) and other companies on SISKOP2MI, the official system of the ministry for Indonesian migrant worker protection.",
@@ -142,15 +130,9 @@ export const en: SiteContent = {
       "PT Sukma Karya Sejati, established in 1996, is a licensed Indonesian migrant worker placement company (P3MI), SIP3MI No. 91201093322550001, issued 5 November 2021.",
     h1: "About PT Sukma Karya Sejati",
     paragraphs: [
-      "PT. Sukma Karya Sejati is a licensed manpower placement company in Indonesia, established in 1996. We specialize in placing workers abroad by leveraging the international job market. Our focus is on enhancing the skills of Indonesian Migrant Workers and providing optimal protection throughout the preparation, placement, and post-placement processes. This ensures that employers or clients find workers who meet their requirements and possess the necessary skills.",
-      "With over a decade of experience and strong relationships with agencies abroad, we strive to assist Indonesian workers with the expertise needed for international positions. Indonesia's large population presents a significant opportunity for placement in various fields, particularly in the Asia Pacific region. We primarily place workers in domestic roles, such as baby sitters and caregivers, as well as in hospitality, construction, plantation, and manufacturing sectors.",
+      "PT Sukma Karya Sejati is a licensed Indonesian migrant worker placement company (P3MI), established in 1996, based in Kalideres, West Jakarta.",
+      "We place workers mainly in domestic roles, such as baby sitters and caregivers, as well as in hospitality, construction, plantation and manufacturing, in the countries listed below.",
     ],
-    visionHeading: "Vision",
-    visionBody:
-      "Become Indonesia's top choice for manpower placement nationwide. We strive to be the most professional, trusted, and respected company in the industry.",
-    missionHeading: "Mission",
-    missionBody:
-      "The program for placing workers abroad leverages the international job market by enhancing the skills and competencies of Indonesian migrant workers. It includes comprehensive protection measures throughout the preparation, placement, and post-placement stages. This ensures that employers and clients can easily find workers who meet their specific requirements and possess the necessary skills.",
     licenceHeading: "Licence",
     licenceRows: {
       companyLabel: "Company",
