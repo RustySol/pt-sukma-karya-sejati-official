@@ -30,14 +30,14 @@ export const company = {
       "Jl. Peta Selatan Ruko Kalideres Indah II Blok A No. 7, 8, 9, Kel. Kalideres, Kec. Kalideres, Jakarta Barat 11840, DKI Jakarta, Indonesia",
   },
   countries: [
-    "Singapore",
-    "Malaysia",
-    "Taiwan",
-    "Hong Kong",
-    "Japan",
-    "Croatia",
-    "Bulgaria",
-    "Turkey",
+    { name: "Singapore", code: "sg" },
+    { name: "Malaysia", code: "my" },
+    { name: "Taiwan", code: "tw" },
+    { name: "Hong Kong", code: "hk" },
+    { name: "Japan", code: "jp" },
+    { name: "Croatia", code: "hr" },
+    { name: "Bulgaria", code: "bg" },
+    { name: "Turkey", code: "tr" },
   ] as const,
 } as const;
 

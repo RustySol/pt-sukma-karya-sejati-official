@@ -75,7 +75,11 @@ export default async function HomePage({
           className="hero-bg"
         />
         <div className="hero-overlay" aria-hidden="true" />
-        <div className="container hero-grid">
+        <div
+          className={
+            heroPhoto ? "container hero-grid" : "container hero-grid hero-grid-single"
+          }
+        >
           <div className="hero-content">
             <h1>{t.home.hero.h1}</h1>
             <p className="hero-sub">{t.home.hero.sub}</p>
@@ -126,42 +130,7 @@ export default async function HomePage({
                 eager
               />
             </div>
-          ) : (
-            <div className="hero-brand-card" aria-hidden="true">
-              <svg
-                className="hero-brand-card-arcs"
-                viewBox="0 0 400 320"
-                fill="none"
-              >
-                <circle
-                  cx="200"
-                  cy="160"
-                  r="140"
-                  stroke="#EDAF38"
-                  strokeWidth="1.5"
-                />
-                <circle
-                  cx="200"
-                  cy="160"
-                  r="105"
-                  stroke="#FFDE59"
-                  strokeWidth="1"
-                  strokeDasharray="6 6"
-                />
-              </svg>
-              <div className="hero-brand-mark">
-                <img
-                  src="/logo/sukma-logo.svg"
-                  alt=""
-                  width={100}
-                  height={100}
-                  loading="eager"
-                />
-              </div>
-              <p className="hero-brand-title">{company.name}</p>
-              <p className="hero-brand-tagline">{company.tagline}</p>
-            </div>
-          )}
+          ) : null}
         </div>
       </section>
 
@@ -235,7 +204,6 @@ export default async function HomePage({
         <div className="container">
           <div className="section-header">
             <h2>{t.home.sectors.heading}</h2>
-            <p>{t.home.sectors.intro}</p>
           </div>
 
           <ul className="sector-grid">
@@ -292,10 +260,7 @@ export default async function HomePage({
       {/* Countries of placement */}
       <section className="section section-soft-blue">
         <div className="container">
-          <CountryChips
-            heading={t.shared.countriesHeading}
-            note={t.shared.countriesNote}
-          />
+          <CountryChips heading={t.shared.countriesHeading} />
         </div>
       </section>
 
@@ -365,29 +330,6 @@ export default async function HomePage({
         </section>
       ) : null}
 
-      {/* Closing CTA band */}
-      <section className="cta-band">
-        <div className="container cta-band-inner">
-          <div>
-            <h2>{t.home.closingCta.heading}</h2>
-            <p>{t.home.closingCta.text}</p>
-          </div>
-          <div className="btn-group">
-            <a
-              href={generalWaUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-accent"
-            >
-              <WhatsAppIcon />
-              <span>{t.cta.whatsapp}</span>
-            </a>
-            <a href={company.officePhoneHref} className="btn btn-outline-light">
-              {t.shared.officePhoneLine}
-            </a>
-          </div>
-        </div>
-      </section>
     </PageShell>
   );
 }

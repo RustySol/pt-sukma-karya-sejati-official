@@ -58,42 +58,9 @@ export default async function AboutPage({
           className="page-banner-bg"
         />
         <div className="page-banner-overlay" aria-hidden="true" />
-        <div className="container page-banner-grid has-emblem">
+        <div className="container page-banner-grid">
           <div>
             <h1>{t.about.h1}</h1>
-          </div>
-
-          <div className="page-banner-emblem" aria-hidden="true">
-            <svg
-              className="page-banner-emblem-rings"
-              viewBox="0 0 180 180"
-              fill="none"
-            >
-              <circle
-                cx="90"
-                cy="90"
-                r="82"
-                stroke="#EDAF38"
-                strokeWidth="1.5"
-                strokeOpacity="0.65"
-              />
-              <circle
-                cx="90"
-                cy="90"
-                r="66"
-                stroke="#FFDE59"
-                strokeWidth="1"
-                strokeDasharray="5 5"
-                strokeOpacity="0.55"
-              />
-            </svg>
-            <img
-              src="/logo/sukma-logo.svg"
-              alt=""
-              width={84}
-              height={84}
-              loading="eager"
-            />
           </div>
         </div>
       </section>
@@ -119,21 +86,6 @@ export default async function AboutPage({
       </section>
 
       <SwirlDivider />
-
-      {/* Vision and Mission */}
-      <section className="section section-subtle">
-        <div className="container vision-mission-grid">
-          <article className="card card-accent vision-card">
-            <h2 style={{ marginTop: 0 }}>{t.about.visionHeading}</h2>
-            <p className="vision-statement">{t.about.visionBody}</p>
-          </article>
-
-          <article className="card card-accent-gold mission-card">
-            <h2 style={{ marginTop: 0 }}>{t.about.missionHeading}</h2>
-            <p className="mission-statement">{t.about.missionBody}</p>
-          </article>
-        </div>
-      </section>
 
       {/* Licence table */}
       <section className="section">
@@ -191,10 +143,7 @@ export default async function AboutPage({
       {/* Countries of placement */}
       <section className="section section-soft-blue">
         <div className="container">
-          <CountryChips
-            heading={t.shared.countriesHeading}
-            note={t.shared.countriesNote}
-          />
+          <CountryChips heading={t.shared.countriesHeading} />
         </div>
       </section>
     </PageShell>

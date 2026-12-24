@@ -57,42 +57,9 @@ export default async function OfficePage({
           className="page-banner-bg"
         />
         <div className="page-banner-overlay" aria-hidden="true" />
-        <div className="container page-banner-grid has-emblem">
+        <div className="container page-banner-grid">
           <div>
             <h1>{t.office.h1}</h1>
-          </div>
-
-          <div className="page-banner-emblem" aria-hidden="true">
-            <svg
-              className="page-banner-emblem-rings"
-              viewBox="0 0 180 180"
-              fill="none"
-            >
-              <circle
-                cx="90"
-                cy="90"
-                r="82"
-                stroke="#EDAF38"
-                strokeWidth="1.5"
-                strokeOpacity="0.65"
-              />
-              <circle
-                cx="90"
-                cy="90"
-                r="66"
-                stroke="#FFDE59"
-                strokeWidth="1"
-                strokeDasharray="5 5"
-                strokeOpacity="0.55"
-              />
-            </svg>
-            <img
-              src="/logo/sukma-logo.svg"
-              alt=""
-              width={84}
-              height={84}
-              loading="eager"
-            />
           </div>
         </div>
       </section>

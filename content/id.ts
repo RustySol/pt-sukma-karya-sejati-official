@@ -48,8 +48,6 @@ export const id: SiteContent = {
       "Manufaktur",
     ],
     countriesHeading: "Negara Penempatan",
-    countriesNote:
-      "Ketersediaan bergantung pada permintaan saat ini. Tanyakan kepada kami via WhatsApp.",
     officePhoneLine: "Telepon kantor: 021-6194664",
   },
   home: {
@@ -59,12 +57,12 @@ export const id: SiteContent = {
       "PT Sukma Karya Sejati adalah perusahaan penempatan berlisensi (P3MI), berdiri sejak 1996, yang menempatkan pekerja Indonesia di 8 negara. Pemberi kerja, agensi, dan pencari kerja: hubungi via WhatsApp.",
     hero: {
       h1: "Pekerja Indonesia, dipersiapkan dan ditempatkan oleh perusahaan berlisensi",
-      sub: "PT. Sukma Karya Sejati adalah perusahaan penempatan tenaga kerja berlisensi di Indonesia yang didirikan pada tahun 1996.",
+      sub: "PT Sukma Karya Sejati telah menempatkan pekerja Indonesia ke luar negeri sejak 1996.",
       licenceLinePrefix: "SIP3MI No. 91201093322550001",
       licenceStatus: "Status di SISKOP2MI: Aktif",
     },
     twoPaths: {
-      heading: "Anda siapa?",
+      heading: "Ada yang bisa kami bantu?",
       employersTitle: "Pemberi Kerja & Agensi",
       employersBody:
         "Beri tahu kami jenis pekerja dan negara yang Anda butuhkan.",
@@ -74,23 +72,17 @@ export const id: SiteContent = {
     },
     about: {
       heading: "Tentang Perusahaan Kami",
-      body: "PT. Sukma Karya Sejati adalah perusahaan penempatan tenaga kerja berlisensi di Indonesia yang didirikan pada tahun 1996. Kami berspesialisasi dalam menempatkan tenaga kerja ke luar negeri dengan memanfaatkan pasar kerja internasional. Fokus kami adalah meningkatkan keterampilan Pekerja Migran Indonesia dan memberikan perlindungan optimal selama proses persiapan, penempatan, dan pasca-penempatan. Hal ini memastikan bahwa pemberi kerja atau klien mendapatkan tenaga kerja yang memenuhi persyaratan dan memiliki keterampilan yang diperlukan.",
+      body: "Sejak 1996, kami menempatkan pekerja Indonesia ke luar negeri, terutama di bidang domestik seperti pengasuh bayi dan perawat, serta di perhotelan, konstruksi, perkebunan, dan manufaktur.",
       moreLink: "Selengkapnya tentang kami dan izin kami →",
     },
     sectors: {
       heading: "Bidang penempatan pekerja",
-      intro:
-        "Kami terutama menempatkan tenaga kerja di bidang domestik, seperti pengasuh bayi dan perawat, serta di sektor perhotelan, konstruksi, perkebunan, dan manufaktur.",
     },
     trainingPictures: {
       heading: "Kegiatan pelatihan",
     },
     articlesTeaser: {
       heading: "Artikel",
-    },
-    closingCta: {
-      heading: "Hubungi kami via WhatsApp",
-      text: "Pemberi kerja, agensi, dan pencari kerja dapat mengirim pesan langsung kepada kami.",
     },
   },
   employers: {
@@ -100,7 +92,7 @@ export const id: SiteContent = {
       "Rekrut pekerja Indonesia melalui PT Sukma Karya Sejati, perusahaan penempatan berlisensi (SIP3MI 91201093322550001) yang berdiri sejak 1996. Kirim kebutuhan Anda via WhatsApp.",
     h1: "Pekerja Indonesia untuk pemberi kerja dan agensi di luar negeri",
     intro:
-      "Dengan pengalaman lebih dari satu dekade serta hubungan yang kuat dengan agensi di luar negeri, kami berupaya membantu tenaga kerja Indonesia memiliki keahlian yang dibutuhkan untuk posisi internasional.",
+      "Beri tahu kami negara, jenis pekerja, dan jumlah yang Anda butuhkan. Kami membalas melalui WhatsApp.",
     includeHeading: "Yang perlu dicantumkan dalam pertanyaan Anda",
     includeItems: [
       "Negara penempatan",
@@ -110,9 +102,6 @@ export const id: SiteContent = {
     ],
     replyNote: "Kami membalas melalui WhatsApp.",
     sectorsHeading: "Bidang",
-    preparationHeading: "Persiapan dan pelatihan",
-    preparationBody:
-      "Program penempatan tenaga kerja ke luar negeri memanfaatkan pasar kerja internasional dengan meningkatkan keterampilan dan kompetensi Pekerja Migran Indonesia. Program ini mencakup langkah-langkah perlindungan yang komprehensif selama tahap persiapan, penempatan, hingga pasca-penempatan. Hal ini memastikan bahwa pemberi kerja dan klien dapat dengan mudah menemukan tenaga kerja yang memenuhi persyaratan khusus mereka serta memiliki keterampilan yang dibutuhkan.",
     licenceHeading: "Cek izin kami",
     licenceBody:
       "PT Sukma Karya Sejati memiliki SIP3MI No. 91201093322550001, terbit 5 November 2021. Anda dapat melihat profil perusahaan kami di situs SISKOP2MI pemerintah.",
@@ -123,8 +112,6 @@ export const id: SiteContent = {
     metaDescription:
       "Tertarik bekerja di luar negeri? Tanyakan kepada PT Sukma Karya Sejati, perusahaan penempatan berlisensi yang berdiri sejak 1996, via WhatsApp, dan cek izin kami di SISKOP2MI.",
     h1: "Tertarik bekerja di luar negeri?",
-    intro:
-      "Fokus kami adalah meningkatkan keterampilan Pekerja Migran Indonesia dan memberikan perlindungan optimal selama proses persiapan, penempatan, dan pasca-penempatan.",
     checkHeading: "Sebelum mendaftar ke mana pun, cek izinnya",
     checkBody:
       "Gunakan hanya perusahaan penempatan yang berlisensi dari pemerintah Indonesia. Anda dapat mengecek PT Sukma Karya Sejati (SIP3MI No. 91201093322550001) dan perusahaan lain di SISKOP2MI, sistem resmi kementerian pelindungan pekerja migran Indonesia.",
@@ -145,15 +132,9 @@ export const id: SiteContent = {
       "PT Sukma Karya Sejati, berdiri sejak 1996, adalah Perusahaan Penempatan Pekerja Migran Indonesia (P3MI) berlisensi, SIP3MI No. 91201093322550001, terbit 5 November 2021.",
     h1: "Tentang PT Sukma Karya Sejati",
     paragraphs: [
-      "PT. Sukma Karya Sejati adalah perusahaan penempatan tenaga kerja berlisensi di Indonesia yang didirikan pada tahun 1996. Kami berspesialisasi dalam menempatkan tenaga kerja ke luar negeri dengan memanfaatkan pasar kerja internasional. Fokus kami adalah meningkatkan keterampilan Pekerja Migran Indonesia dan memberikan perlindungan optimal selama proses persiapan, penempatan, dan pasca-penempatan. Hal ini memastikan bahwa pemberi kerja atau klien mendapatkan tenaga kerja yang memenuhi persyaratan dan memiliki keterampilan yang diperlukan.",
-      "Dengan pengalaman lebih dari satu dekade serta hubungan yang kuat dengan agensi di luar negeri, kami berupaya membantu tenaga kerja Indonesia memiliki keahlian yang dibutuhkan untuk posisi internasional. Populasi di Indonesia memberikan peluang besar untuk penempatan tenaga kerja di berbagai bidang, khususnya di wilayah Asia Pasifik. Kami terutama menempatkan tenaga kerja di bidang domestik, seperti pengasuh bayi dan perawat, serta di sektor perhotelan, konstruksi, perkebunan, dan manufaktur.",
+      "PT Sukma Karya Sejati adalah Perusahaan Penempatan Pekerja Migran Indonesia (P3MI) berlisensi yang berdiri sejak 1996, berkantor pusat di Kalideres, Jakarta Barat.",
+      "Kami terutama menempatkan pekerja di bidang domestik, seperti pengasuh bayi dan perawat, serta di sektor perhotelan, konstruksi, perkebunan, dan manufaktur, di negara-negara yang tercantum di bawah.",
     ],
-    visionHeading: "Visi",
-    visionBody:
-      "Menjadi pilihan utama di Indonesia untuk penempatan tenaga kerja secara nasional. Kami berupaya untuk menjadi perusahaan yang paling profesional, terpercaya, dan dihormati di industri ini.",
-    missionHeading: "Misi",
-    missionBody:
-      "Program penempatan tenaga kerja ke luar negeri memanfaatkan pasar kerja internasional dengan meningkatkan keterampilan dan kompetensi Pekerja Migran Indonesia. Program ini mencakup langkah-langkah perlindungan yang komprehensif selama tahap persiapan, penempatan, hingga pasca-penempatan. Hal ini memastikan bahwa pemberi kerja dan klien dapat dengan mudah menemukan tenaga kerja yang memenuhi persyaratan khusus mereka serta memiliki keterampilan yang dibutuhkan.",
     licenceHeading: "Izin",
     licenceRows: {
       companyLabel: "Perusahaan",

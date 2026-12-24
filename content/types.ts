@@ -66,7 +66,6 @@ export interface SiteContent {
   shared: {
     sectors: readonly string[];
     countriesHeading: string;
-    countriesNote: string;
     officePhoneLine: string;
   };
   home: {
@@ -92,17 +91,12 @@ export interface SiteContent {
     };
     sectors: {
       heading: string;
-      intro: string;
     };
     trainingPictures: {
       heading: string;
     };
     articlesTeaser: {
       heading: string;
-    };
-    closingCta: {
-      heading: string;
-      text: string;
     };
   };
   employers: {
@@ -114,8 +108,6 @@ export interface SiteContent {
     includeItems: readonly string[];
     replyNote: string;
     sectorsHeading: string;
-    preparationHeading: string;
-    preparationBody: string;
     licenceHeading: string;
     licenceBody: string;
   };
@@ -123,7 +115,6 @@ export interface SiteContent {
     metaTitle: string;
     metaDescription: string;
     h1: string;
-    intro: string;
     checkHeading: string;
     checkBody: string;
     checkLinkLabel: string;
@@ -137,10 +128,6 @@ export interface SiteContent {
     metaDescription: string;
     h1: string;
     paragraphs: readonly string[];
-    visionHeading: string;
-    visionBody: string;
-    missionHeading: string;
-    missionBody: string;
     licenceHeading: string;
     licenceRows: {
       companyLabel: string;
