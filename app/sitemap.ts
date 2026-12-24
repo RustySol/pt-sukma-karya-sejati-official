@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getArticleLanguages, getPublishedArticles } from "@/lib/articles";
 import { absoluteUrl } from "@/lib/seo";
-import { LOCALES } from "@/lib/site-config";
+import { homeHref, LOCALES } from "@/lib/site-config";
 
 export const dynamic = "force-static";
 
@@ -19,9 +19,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = [];
 
   for (const segment of STATIC_PATHS) {
-    const suffix = segment ? `/${segment}/` : "/";
-    const enUrl = absoluteUrl(`/en${suffix}`);
-    const idUrl = absoluteUrl(`/id${suffix}`);
+    const isHome = segment === "";
+    const enUrl = isHome
+      ? absoluteUrl(homeHref("en"))
+      : absoluteUrl(`/en/${segment}/`);
+    const idUrl = isHome
+      ? absoluteUrl(homeHref("id"))
+      : absoluteUrl(`/id/${segment}/`);
+    const defaultUrl = isHome ? idUrl : enUrl;
 
     for (const lang of LOCALES) {
       entries.push({
@@ -30,7 +35,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
           languages: {
             en: enUrl,
             id: idUrl,
-            "x-default": enUrl,
+            "x-default": defaultUrl,
           },
         },
       });

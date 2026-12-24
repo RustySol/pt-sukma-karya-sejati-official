@@ -28,7 +28,6 @@ export const id: SiteContent = {
     officePhoneLabel: "Telepon kantor",
     headOfficeLabel: "Kantor Pusat",
   },
-  skip: "Lewati ke konten",
   whatsappMessages: {
     general:
       "Halo PT Sukma Karya Sejati, saya menemukan situs web Anda dan ingin mendapatkan informasi lebih lanjut.",

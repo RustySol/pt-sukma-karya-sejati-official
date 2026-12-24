@@ -26,3 +26,7 @@ export const LOCALES: readonly Locale[] = ["en", "id"] as const;
 export function isLocale(value: string): value is Locale {
   return value === "en" || value === "id";
 }
+
+export function homeHref(lang: Locale): string {
+  return lang === "id" ? "/" : "/en/";
+}

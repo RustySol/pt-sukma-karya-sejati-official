@@ -56,7 +56,6 @@ export interface SiteContent {
     officePhoneLabel: string;
     headOfficeLabel: string;
   };
-  skip: string;
   whatsappMessages: {
     general: string;
     employer: string;

@@ -28,7 +28,6 @@ export const en: SiteContent = {
     officePhoneLabel: "Office phone",
     headOfficeLabel: "Head office",
   },
-  skip: "Skip to content",
   whatsappMessages: {
     general:
       "Hello PT Sukma Karya Sejati, I found your website and would like more information.",
